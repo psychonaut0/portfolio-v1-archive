@@ -1,0 +1,20 @@
+{
+  "kind": "singleType",
+  "collectionName": "global_setting",
+  "info": {
+    "singularName": "global-settings",
+    "pluralName": "global-setting",
+    "displayName": "Global settings"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "socials": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::social.social"
+    }
+  }
+}

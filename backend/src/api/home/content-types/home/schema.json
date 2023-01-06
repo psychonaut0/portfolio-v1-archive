@@ -16,19 +16,13 @@
       "type": "string",
       "required": false
     },
-    "mainImage": {
-      "type": "media",
-      "multiple": false,
-      "required": false,
-      "allowedTypes": [
-        "images"
-      ]
-    },
-    "menuName": {
-      "type": "string"
-    },
     "content": {
       "type": "richtext"
+    },
+    "socials": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::social.social"
     }
   }
 }
